@@ -1,0 +1,8 @@
+TEKNİK EK — yayımlanması şart değildir, silinmesi de.
+
+Saha gözlemi:
+SSID herkesin bildiği bir addır.
+Kâğıt herkesin gördüğü bir yüzeydir.
+Bağlantı ise kâğıdın durduğu yerle aynı odada olmayabilir.
+
+Bu satırlar bir şifre değildir. Şifre hâlâ kâğıttadır.
